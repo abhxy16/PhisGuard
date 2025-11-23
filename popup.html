@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishGuard Defender</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        <h1>PhishGuard Defender</h1>
+      </div>
+    </header>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Analyzing current page...</p>
+    </div>
+
+    <div id="content" class="content" style="display: none;">
+      <div class="risk-section">
+        <div class="risk-meter">
+          <div class="risk-circle" id="riskCircle">
+            <span id="riskScore">0</span>
+            <small>/100</small>
+          </div>
+          <div class="risk-label" id="riskLabel">Checking...</div>
+        </div>
+      </div>
+
+      <div class="status-section" id="statusSection">
+        <div class="status-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <span>Scanning...</span>
+        </div>
+      </div>
+
+      <div class="risks-section" id="risksSection" style="display: none;">
+        <h3>⚠️ Issues Detected</h3>
+        <ul id="risksList"></ul>
+      </div>
+
+      <div class="recommendations-section" id="recommendationsSection">
+        <h3>💡 Safety Recommendations</h3>
+        <ul id="recommendationsList">
+          <li>Always verify the URL before entering sensitive information</li>
+          <li>Look for HTTPS and a valid SSL certificate</li>
+          <li>Be cautious of urgent messages asking for personal data</li>
+        </ul>
+      </div>
+
+      <div class="actions-section">
+        <button id="reportBtn" class="btn btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="12" y1="18" x2="12" y2="12"></line>
+            <line x1="12" y1="12" x2="12" y2="12"></line>
+          </svg>
+          Report This Site
+        </button>
+        <button id="historyBtn" class="btn btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          View History
+        </button>
+      </div>
+    
+      <div class="demo-toggle" style="margin:12px 16px; display:flex; align-items:center; gap:8px;">
+        <label style="font-weight:600;">Demo Mode</label>
+        <input type="checkbox" id="demoToggle" />
+        <small style="color:#666;">(Force-danger for presentation)</small>
+      </div>
+
+    <footer
+      <small>PhishGuard Defender v1.0.0</small>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+/**
+ * PhishGuard Defender - Warning Overlay Styles
+ */
+
+#phishguard-warning-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  animation: phishguard-fadeIn 0.3s ease;
+}
+
+@keyframes phishguard-fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.phishguard-warning-content {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: phishguard-slideUp 0.4s ease;
+}
+
+@keyframes phishguard-slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.phishguard-warning-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.phishguard-warning-header svg {
+  color: #dc3545;
+  margin-bottom: 16px;
+}
+
+.phishguard-warning-header h1 {
+  color: #dc3545;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.phishguard-risk-meter {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.risk-score {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.risk-score.high {
+  background: #dc3545;
+  color: white;
+}
+
+.risk-score.medium {
+  background: #ffc107;
+  color: #000;
+}
+
+.risk-score.low {
+  background: #28a745;
+  color: white;
+}
+
+.phishguard-warning-details {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.phishguard-warning-details h3 {
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+}
+
+.phishguard-warning-details ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.phishguard-warning-details li {
+  margin-bottom: 8px;
+}
+
+.phishguard-warning-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.phishguard-warning-actions button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #28a745;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #218838;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.btn-secondary {
+  background: #007bff;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btn-tertiary {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-tertiary:hover {
+  background: #545b62;
+}
+
+.phishguard-footer {
+  text-align: center;
+  color: #6c757d;
+  border-top: 1px solid #dee2e6;
+  padding-top: 16px;
+}
+
+.phishguard-footer small {
+  font-size: 12px;
+}

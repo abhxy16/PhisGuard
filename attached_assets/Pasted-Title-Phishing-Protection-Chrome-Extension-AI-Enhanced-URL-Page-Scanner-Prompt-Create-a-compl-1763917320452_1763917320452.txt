@@ -1,0 +1,131 @@
+Title:
+Phishing Protection Chrome Extension – AI-Enhanced URL & Page Scanner
+
+Prompt:
+Create a complete and production-ready Chrome Extension named “PhishGuard Defender” that protects users from phishing attacks using a combination of rule-based detection and lightweight AI analysis.
+
+Extension Requirements
+
+Manifest
+
+Use Manifest V3
+
+Provide extension name, description, permissions, icons.
+
+Permissions Needed
+
+"activeTab"
+
+"scripting"
+
+"tabs"
+
+"storage"
+
+"notifications"
+
+Core Features
+
+A. URL-Based Detection
+
+Identify suspicious URL patterns.
+
+Flag homograph attacks (Unicode spoofing), e.g., “paypa1.com”.
+
+Detect:
+
+Extra subdomains (e.g., login.verify.paypal.com.fraud.net)
+
+Misspellings
+
+IP-based URLs
+
+Long, obfuscated tracking URLs
+
+Provide a risk score (0–100).
+
+B. Page Content Scanning
+
+Detect fake login forms.
+
+Identify hidden inputs collecting sensitive data.
+
+Look for:
+
+Fake “login” buttons
+
+No SSL / mixed content
+
+Suspicious JavaScript events (e.g., keylogger patterns)
+
+C. AI-Based Classification
+
+Use a local lightweight ML model or rule-based heuristics (no external backend required).
+
+Apply scoring using:
+
+URL reputation (heuristic scoring)
+
+Suspicious keywords (e.g., “verify your account”, “security alert”)
+
+DOM structure anomalies
+
+D. Real-Time Warning System
+
+Show popup overlay when a page is flagged as phishing.
+
+Provide options:
+
+“Go Back Safely”
+
+“Proceed Anyway”
+
+“Report This Site”
+
+E. User Interface
+
+A popup dashboard displaying:
+
+Page risk score
+
+Why it was flagged
+
+Safety recommendations
+
+F. Local Storage
+
+Save reported URLs.
+
+Provide a “view report history” page.
+
+Files to Generate
+
+manifest.json
+
+background.js (main detection logic)
+
+content.js (page scanner)
+
+popup.html, popup.js, popup.css
+
+styles/ folder (clean & professional UI)
+
+icons/ folder with 16x16, 32x32, 128x128 icons
+
+Quality Requirements
+
+Clean, documented, university-level professional code.
+
+No external backend dependency.
+
+Simple, modern UI.
+
+Efficient performance (non-blocking scripts).
+
+Output Format
+
+Provide the full file structure.
+
+Provide all code files completely.
+
+Include instructions on how to install and test the extension in Chrome.
